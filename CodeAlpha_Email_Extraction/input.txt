@@ -1,0 +1,4 @@
+Hello, contact us at support@gmail.com
+For college queries mail admin@college.edu
+Another email: test.user123@yahoo.in
+Random text without email
