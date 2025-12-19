@@ -1,0 +1,7 @@
+Stock portfolio summary
+-----------------------
+google: 4200
+amazon: 5400
+tcs: 21000
+-----------------------
+Total Investment: 30600
